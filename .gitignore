@@ -1,0 +1,12 @@
+# Do not commit credentials, private exports or temporary files
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.log
+*.evtx
+*password*.txt
+wazuh-install-files.tar
+Thumbs.db
+.DS_Store
